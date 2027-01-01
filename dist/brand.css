@@ -53,7 +53,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .nav-count{min-width:22px;padding:1px 6px;border-radius:11px;background:var(--sky);color:var(--deep);font-size:12px;font-weight:800;text-align:center}
 .tenant{border-color:#ffffff2e;padding:10px}.tenant b{font-size:13px;line-height:1.35;display:block}.tenant small{display:block;color:#c9ecfd;font-size:12px}.avatar{background:#ffffff1f;color:#fff}
 .reset-link{display:flex;align-items:center;gap:8px;width:100%;min-height:36px;margin-top:6px;padding:4px 10px;border:0;border-radius:8px;background:none;color:#dfe6fb;font-size:13px}.reset-link:hover{background:#ffffff14}
-.legal{color:#dfe6fb;margin-top:6px;text-align:start;padding:0 10px}.scrim,.menu-btn,.logo-top{display:none}
+.scrim,.menu-btn,.logo-top{display:none}
 
 /* Top bar */
 .topbar{border-color:var(--line)}.demo-tag{background:#eaf7ec;color:#00602f;border-color:#b9e3c5}
@@ -116,7 +116,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .sidebar{position:fixed;z-index:40;inset-block:0;inset-inline-start:0;width:min(300px,86vw);height:100dvh;overflow-y:auto;display:flex;padding:18px 14px 70px;visibility:hidden;transform:translateX(-102%);transition:transform .22s ease-out,visibility 0s .22s}
 [dir="rtl"] .sidebar{transform:translateX(102%)}.menu-open .sidebar{visibility:visible;transform:none!important;transition:transform .22s ease-out}
 .menu-open .scrim{display:block;position:fixed;inset:0;z-index:39;border:0;background:#0a0e3a99}.menu-open body{overflow:hidden}
-.nav{overflow:visible}.nav-label{display:block}.sidebar .nav button{min-height:46px;font-size:15px}.sidebar-bottom{padding-top:16px;margin-top:auto}.sidebar-bottom .tenant{display:flex}.sidebar-bottom .legal{padding:0 10px;margin-top:6px}.reset-link{min-height:44px}
+.nav{overflow:visible}.nav-label{display:block}.sidebar .nav button{min-height:46px;font-size:15px}.sidebar-bottom{padding-top:16px;margin-top:auto}.sidebar-bottom .tenant{display:flex}.reset-link{min-height:44px}
 .topbar{background:var(--navy);border:0;padding:10px 16px 12px;display:grid;grid-template-columns:auto 1fr auto;gap:10px;position:sticky}
 .menu-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px 0 10px;border:1px solid #ffffff4d;border-radius:9px;background:none;color:#fff;font-weight:700}[dir="rtl"] .menu-btn{padding:0 10px 0 14px}
 .logo-top{display:block;width:62px;height:40px;justify-self:center;align-self:center}.crumb{display:none}.topbar .right{display:contents}
