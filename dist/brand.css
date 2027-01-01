@@ -140,3 +140,4 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .network-strip{background:var(--blue);border-color:var(--blue);color:#fff}.network-strip small,.network-strip .owner-stats b{color:#fff}.network-strip .owner-stats b{font-size:28px;line-height:1.2;font-variant-numeric:tabular-nums;white-space:nowrap}
 .metric .big{overflow-wrap:anywhere}@media(max-width:1300px) and (min-width:901px){.metric .big{font-size:23px}}@media(max-width:560px){.metric .big{font-size:19px}.network-strip .owner-stats b{font-size:24px}}
 .content>.card+.card{margin-top:20px}@media(min-width:641px){[data-page="offers"] .grid2 td .cell{white-space:nowrap}[data-page="offers"] .grid2 td,[data-page="offers"] .grid2 th{padding-inline:8px}}
+@media(max-width:1439px){[data-role="admin"][data-page="offers"] .grid2{grid-template-columns:minmax(0,1fr)}}
