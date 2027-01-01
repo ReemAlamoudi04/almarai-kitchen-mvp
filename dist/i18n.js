@@ -849,7 +849,112 @@ Order value	قيمة الطلبات
 Makkah	مكة المكرمة
 Eastern Province	المنطقة الشرقية
 Madinah	المدينة المنورة
-Asir	عسير`;
+Asir	عسير
+Simulated data	بيانات افتراضية
+Increase market share	زيادة الحصة السوقية
+Where can Almarai sell more?	أين تستطيع المراعي أن تبيع أكثر؟
+Customer penetration	نسبة الوصول للعملاء
+Businesses that already buy Almarai products.	المنشآت التي تشتري منتجات المراعي حاليًا.
+of 40,000 businesses	من 40,000 منشأة
+Penetration by segment	الوصول حسب القطاع
+Cafés	المقاهي
+Restaurants	المطاعم
+Hotels	الفنادق
+14,000 customers today. 26,000 not yet customers.	14,000 عميل اليوم، و26,000 ليسوا عملاء بعد.
+Cross-selling opportunities	فرص البيع التكميلي
+Customers using ingredients Almarai makes but does not supply to them.	عملاء يستخدمون مكونات تنتجها المراعي لكنها لا توردها لهم.
+of 14,000 existing customers	من 14,000 عميل حالي
+Customers by missing product	العملاء حسب المنتج الناقص
+One customer can need more than one product.	قد يحتاج العميل الواحد إلى أكثر من منتج.
+Untapped revenue potential	الإيرادات غير المستغلة
+Yearly sales from new customers and from selling more to existing ones.	مبيعات سنوية من عملاء جدد ومن بيع المزيد للعملاء الحاليين.
+SAR 936M	936 مليون ر.س
+per year	سنويًا
+Potential by segment (SAR million)	الفرصة حسب القطاع (مليون ر.س)
+New customers	عملاء جدد
+Existing customers	عملاء حاليون
+New: SAR 770M. Existing: SAR 167M. Rounded.	الجدد: 770 مليون ر.س. الحاليون: 167 مليون ر.س. الأرقام مقربة.
+Growth actions in connected kitchens	إجراءات النمو في المطابخ المتصلة
+Understand the market	فهم السوق
+What is the market consuming?	ماذا يستهلك السوق؟
+Top 20 ingredients by demand	أعلى 20 مكونًا طلبًا
+Share of 40,000 businesses that use each ingredient.	نسبة المنشآت التي تستخدم كل مكون من أصل 40,000.
+Dairy and chicken	الألبان والدجاج
+Other ingredients	مكونات أخرى
+Ingredient consumption volume	حجم استهلاك المكونات
+Estimated tonnes used. Nine of the 20 ingredients are shown.	الكميات التقديرية بالطن. يظهر 9 من 20 مكونًا.
+Ingredient	المكون
+Monthly (tonnes)	شهريًا (طن)
+Annual (tonnes)	سنويًا (طن)
+Demand distribution	توزيع الطلب
+Share of ingredient use on menus.	حصة استخدام المكونات في قوائم الطعام.
+Business segment	قطاع المنشأة
+Geographical region	المنطقة الجغرافية
+Cuisine type	نوع المطبخ
+Other regions	مناطق أخرى
+Saudi and Arabic	سعودي وعربي
+Fast food	وجبات سريعة
+Café and bakery	مقهى ومخبز
+Asian	آسيوي
+Italian	إيطالي
+Connected kitchens: supply and actions	المطابخ المتصلة: التوريد والإجراءات
+Product development and innovation	تطوير المنتجات والابتكار
+What new products should Almarai develop?	ما المنتجات الجديدة التي يجب أن تطورها المراعي؟
+Product portfolio gaps	فجوات محفظة المنتجات
+Ingredients in high demand that Almarai may not make today.	مكونات عليها طلب عالٍ وقد لا تنتجها المراعي اليوم.
+used by 10,800 businesses	تستخدمه 10,800 منشأة
+Businesses using the ingredient	المنشآت التي تستخدم المكون
+Examples only. Check against Almarai’s current product list.	أمثلة فقط. تُراجع مع قائمة منتجات المراعي الحالية.
+Emerging ingredient trends	اتجاهات المكونات الصاعدة
+Ingredients growing fastest on menus.	المكونات الأسرع نموًا في قوائم الطعام.
+matcha growth, Q1 to Q4	نمو الماتشا من الربع الأول إلى الرابع
+Share of menus with the ingredient	نسبة القوائم التي تحتوي المكون
+Q1	ر1
+Q2	ر2
+Q3	ر3
+Q4	ر4
+Product customization opportunities	فرص تخصيص المنتجات
+Demand for specific flavors, formulas, pack sizes and formats.	الطلب على نكهات وتركيبات وأحجام وأشكال محددة.
+businesses need barista milk	منشأة تحتاج حليب باريستا
+Businesses with this need	المنشآت التي لديها هذا الاحتياج
+Barista milk with more foam	حليب باريستا برغوة أكثر
+5-liter milk pack	عبوة حليب 5 لتر
+Shredded cheese, ready to use	جبن مبشور جاهز للاستخدام
+Lactose-free cooking cream	كريمة طبخ خالية من اللاكتوز
+Pistachio-flavored milk	حليب بنكهة الفستق
+Single-portion butter	زبدة بحصص فردية
+Formulation	التركيبة
+Packaging size	حجم العبوة
+Ingredient format	شكل المكون
+Flavor	النكهة
+Share of spend in connected kitchens	حصة الإنفاق في المطابخ المتصلة
+Per month, in 3,000 connected kitchens	شهريًا في 3,000 مطبخ متصل
+Fresh milk	حليب طازج
+Sugar	سكر
+Cooking oil	زيت طبخ
+Eggs	بيض
+Butter	زبدة
+Onion	بصل
+Tomato	طماطم
+Cooking cream	كريمة طبخ
+Chicken	دجاج
+Mozzarella	موزاريلا
+Flour	دقيق
+Rice	أرز
+Coffee beans	حبوب قهوة
+Lemon	ليمون
+Garlic	ثوم
+Yogurt	زبادي
+Cream cheese	جبنة كريمية
+Potato	بطاطس
+Chocolate	شوكولاتة
+Oat drink	مشروب الشوفان
+Cheese	جبن
+Long-life milk	حليب طويل الأجل
+Bakery products	مخبوزات
+Pistachio paste	معجون فستق
+Coconut milk	حليب جوز الهند
+Matcha powder	بودرة ماتشا`;
 const dict = Object.fromEntries(entries.split("\n").map(line=>line.split("\t")));
 const n="[\\d,.]+";
 function tr(value,lang){

@@ -141,3 +141,20 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .metric .big{overflow-wrap:anywhere}@media(max-width:1300px) and (min-width:901px){.metric .big{font-size:23px}}@media(max-width:560px){.metric .big{font-size:19px}.network-strip .owner-stats b{font-size:24px}}
 .content>.card+.card{margin-top:20px}@media(min-width:641px){[data-page="offers"] .grid2 td .cell{white-space:nowrap}[data-page="offers"] .grid2 td,[data-page="offers"] .grid2 th{padding-inline:8px}}
 @media(max-width:1439px){[data-role="admin"][data-page="offers"] .grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* Market view charts (Almarai workspace) */
+.market-head{align-items:flex-end;gap:12px}.market-head p{color:var(--muted);margin-top:2px}.content>.grid3.market,.market-demand{margin-bottom:20px}.content>.card+.sectionhead{margin-top:28px}
+.market{align-items:stretch}.market-demand{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:20px}.market-demand>.card,.grid3.market>.card{margin:0}
+.headline{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-bottom:16px}.headline strong{font-size:34px;line-height:1.15;color:var(--blue);letter-spacing:-.01em}.headline span{color:var(--muted);font-size:14px}
+.chart-title{font-size:14px;margin:0 0 8px}.chart-note{margin-top:14px;padding:10px 12px;border-radius:9px;background:#eef6fc;color:var(--muted);font-size:13px}
+.bars,.needs{list-style:none;margin:0;padding:0}.bars li{display:grid;grid-template-columns:minmax(92px,38%) minmax(0,1fr) 46px;align-items:center;gap:10px;min-height:28px;font-size:14px}.bars b{text-align:end;font-variant-numeric:tabular-nums}
+.track{display:flex;gap:2px;height:12px}.track i{display:block;height:100%;background:var(--darkgreen)}.track i:last-child{border-start-end-radius:4px;border-end-end-radius:4px}.track i.alt{background:#3a7bd5}.track i.other{background:#8fa3bd}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}.key{display:flex;flex-wrap:wrap;gap:4px 18px;margin-bottom:10px;font-size:13px;color:var(--muted)}.key span{display:flex;align-items:center;gap:7px}.key i{width:11px;height:11px;border-radius:3px;background:var(--darkgreen)}.key i.alt{background:#3a7bd5}.key i.other{background:#8fa3bd}
+.market-demand table td,.market-demand table th{padding-block:9px}.market-demand td .cell{font-variant-numeric:tabular-nums}
+.needs li{padding:7px 0}.needs li>div{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;font-size:14px}.needs small{display:block;color:var(--muted);font-size:12px}.needs .track{height:6px;margin-top:5px;border-radius:4px;background:#e4ebf3}.needs .track i{border-radius:4px}
+.trend{display:block;width:100%;height:auto;overflow:visible}.trend text{font-size:12px;fill:var(--muted)}.trend .grid{stroke:#dde6f0;stroke-width:1}.trend polyline{fill:none;stroke:var(--c);stroke-width:2;stroke-linejoin:round}.trend circle{fill:var(--c);stroke:#fff;stroke-width:2}.trend .hit{fill:transparent;stroke:none}.trend g text{fill:var(--ink);font-weight:700}
+.trend .s0{--c:#3a47a8}.trend .s1{--c:#008f4a}.trend .s2{--c:#0098d8}.trend .s3{--c:#c2620c}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chips>span{padding:3px 10px;border-radius:14px;background:#eef6fc;font-size:13px}
+@media(max-width:1280px){.grid3.market:not(.dist){grid-template-columns:1fr 1fr}.market-demand{grid-template-columns:1fr}}
+@media(max-width:900px){.grid3.market,.grid3.market:not(.dist){grid-template-columns:minmax(0,1fr)}}@media(max-width:640px){.two-col{grid-template-columns:1fr}}
+@media(max-width:640px){.market-demand .tablewrap table{display:table}.market-demand .tablewrap thead{position:static;width:auto;height:auto;clip-path:none;display:table-header-group}.market-demand .tablewrap tbody{display:table-row-group}.market-demand .tablewrap tr{display:table-row}.market-demand .tablewrap td,.market-demand .tablewrap tr:last-child td{display:table-cell;width:auto;padding:9px 8px;text-align:start}.market-demand .tablewrap td:before{display:none}.market-demand th{padding-inline:8px;white-space:normal}}
