@@ -831,7 +831,25 @@ Fill in this field.	املأ هذا الحقل.
 Enter a number.	أدخل رقمًا.
 Enter a whole number.	أدخل رقمًا صحيحًا.
 Choose a later date.	اختر تاريخًا لاحقًا.
-Check this value.	تحقق من هذه القيمة.`;
+Check this value.	تحقق من هذه القيمة.
+Almarai · National network · Supplier workspace	المراعي · الشبكة الوطنية · مساحة فريق التوريد
+Connected kitchens this week	المطابخ المتصلة هذا الأسبوع
+Simulated data. Foodics is the proposed first POS partner.	بيانات افتراضية. فودكس هو أول شريك مقترح لنقاط البيع.
+Kitchens	المطابخ
+POS sales read	عمليات بيع من نقاط البيع
+Milk ordered	حليب مطلوب
+National milk demand	الطلب الوطني على الحليب
+Simulated daily demand and capacity (L)	الطلب اليومي والطاقة المتاحة، بيانات افتراضية (لتر)
+Across all connected kitchens	من جميع المطابخ المتصلة
+Orders by region	الطلبات حسب المنطقة
+Simulated weekly orders from connected kitchens.	طلبات أسبوعية افتراضية من المطابخ المتصلة.
+Region	المنطقة
+Orders this week	طلبات هذا الأسبوع
+Order value	قيمة الطلبات
+Makkah	مكة المكرمة
+Eastern Province	المنطقة الشرقية
+Madinah	المدينة المنورة
+Asir	عسير`;
 const dict = Object.fromEntries(entries.split("\n").map(line=>line.split("\t")));
 const n="[\\d,.]+";
 function tr(value,lang){
@@ -844,6 +862,8 @@ function tr(value,lang){
     [/^Milk stock covers ([\d,.]+) days\. Nothing urgent to order\.$/, "مخزون الحليب يكفي $1 يوم. لا يوجد طلب عاجل."],
     [/^(\d+) ideas ready to try\.$/, "$1 أفكار جاهزة للتجربة."],
     [/^Back to (.+)$/, (_,v)=>"رجوع إلى "+tr(v,lang)],
+    [/^([\d,]+) kitchens feed this view every day\.$/, "$1 مطبخ يغذي هذه الشاشة يوميًا."],
+    [/^Active in ([\d,]+) kitchens$/, "مفعّلة في $1 مطبخ"],
     [/^(\d+) waiting$/, "$1 بانتظارك"],
     [/^Pack of ([\d,.]+ (?:L|kg))$/, (_,v)=>"عبوة "+tr(v,lang)],
     [/^Add ([\d,.]+ (?:L|kg))$/, (_,v)=>"أضف "+tr(v,lang)],
