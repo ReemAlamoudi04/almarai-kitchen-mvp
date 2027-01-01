@@ -30,7 +30,7 @@ Reset demo	إعادة ضبط الديمو
 Reset demonstration	إعادة ضبط العرض التجريبي
 Reset demonstration?	إعادة ضبط العرض التجريبي؟
 MBSC student concept · Not official	مشروع طلابي من كلية الأمير محمد بن سلمان، غير رسمي
-Almarai Kitchen · MBSC concept prototype · Synthetic data. No payments, real orders, or live integrations.	مطبخ المراعي · نموذج أولي لمشروع طلابي من كلية الأمير محمد بن سلمان · بيانات افتراضية، دون مدفوعات أو طلبات فعلية أو تكاملات حية.
+Almarai Kitchen · MBSC student concept, not an official Almarai product · Synthetic data. No payments, real orders, or live integrations.	مطبخ المراعي · مشروع طلابي من كلية الأمير محمد بن سلمان، وليس منتجًا رسميًا للمراعي · بيانات افتراضية، دون مدفوعات أو طلبات فعلية أو تكاملات حية.
 Almarai Kitchen	مطبخ المراعي
 Good morning, Kitchen Team	صباح الخير، فريق المطعم
 Al Nakheel Café · Riyadh · Foodservice workspace	كافيه النخيل · الرياض · مساحة خدمات الأغذية
@@ -843,6 +843,7 @@ function tr(value,lang){
     [/^Milk stock covers ([\d,.]+) days\. Order ([\d,.]+) L to cover the next 7 days\.$/, "مخزون الحليب يكفي $1 يوم. اطلب $2 لتر لتغطية الأيام السبعة القادمة."],
     [/^Milk stock covers ([\d,.]+) days\. Nothing urgent to order\.$/, "مخزون الحليب يكفي $1 يوم. لا يوجد طلب عاجل."],
     [/^(\d+) ideas ready to try\.$/, "$1 أفكار جاهزة للتجربة."],
+    [/^Back to (.+)$/, (_,v)=>"رجوع إلى "+tr(v,lang)],
     [/^(\d+) waiting$/, "$1 بانتظارك"],
     [/^Pack of ([\d,.]+ (?:L|kg))$/, (_,v)=>"عبوة "+tr(v,lang)],
     [/^Add ([\d,.]+ (?:L|kg))$/, (_,v)=>"أضف "+tr(v,lang)],
