@@ -29,7 +29,7 @@ def bundle_version() -> tuple:
 def bundled_page(version: tuple) -> str:
     """Inline the checked-in source and assets so the demo works without a second host."""
     page = (ROOT / "index.html").read_text(encoding="utf-8")
-    for name in ("fonts.css", "style.css"):
+    for name in ("fonts.css", "style.css", "brand.css"):
         css = (ROOT / name).read_text(encoding="utf-8")
         css = re.sub(r"url\(['\"]?(assets/[^)'\"]+)['\"]?\)", lambda m: f"url('{embed_asset(m.group(1))}')", css)
         page = page.replace(f'<link rel="stylesheet" href="{name}">', f"<style>{css}</style>")

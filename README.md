@@ -17,7 +17,7 @@ streamlit run streamlit_app.py
 
 The same `dist/` files can be served as a static site. The Streamlit entry point inlines the checked-in CSS, JavaScript, and font/image assets into its own iframe, so a second live website is not required. Browser-local demo state has no server-side database. The role switch is for demonstration, not authentication. The restaurant account can order several brands and branches together; deferred orders remain uncommitted until a simulated referral and approval. All payment methods are illustrative.
 
-Demo images and Almarai marks are used for the educational concept only. Almarai font is distributed under its bundled SIL Open Font License (`dist/assets/fonts/OFL.txt`).
+Demo images and Almarai marks are used for the educational concept only. The scenes, truck, product art, icons and logo in `dist/assets/brand/` come from the MBSC x Almarai student briefing deck and are not covered by an open licence; the colours and icon rules that use them are in `dist/brand.css`. Almarai font is distributed under its bundled SIL Open Font License (`dist/assets/fonts/OFL.txt`).
 
 ## Updating, redeploying and rolling back
 

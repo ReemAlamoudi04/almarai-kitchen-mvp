@@ -795,7 +795,43 @@ Kitchen checks out the cart	المطبخ يكمل الطلب من السلة
 Confirmed purchases and pending financing appear in the supplier workspace.	تظهر المشتريات المؤكدة والتمويل المعلق في مساحة المورد.
 Orders from every brand and branch, with checkout and payment status.	طلبات كل العلامات والفروع مع حالة عملية الشراء والدفع.
 Only confirmed orders contribute to committed manufacturing demand.	الطلبات المؤكدة فقط تدخل ضمن طلب التصنيع المؤكد.
-Confirmed orders and reservations are distinct in this demo. Pending reservations, financing requests and basket quantities are uncommitted.	الطلبات المؤكدة والحجوزات منفصلة في هذا الديمو. الحجوزات المعلقة وطلبات التمويل والسلة غير مؤكدة.`;
+Confirmed orders and reservations are distinct in this demo. Pending reservations, financing requests and basket quantities are uncommitted.	الطلبات المؤكدة والحجوزات منفصلة في هذا الديمو. الحجوزات المعلقة وطلبات التمويل والسلة غير مؤكدة.
+Good afternoon, Kitchen Team	مساء الخير، فريق المطعم
+Good evening, Kitchen Team	مساء الخير، فريق المطعم
+Al Nakheel Café · Riyadh	كافيه النخيل · الرياض
+Daily operations	العمليات اليومية
+Grow your sales	نمّ مبيعاتك
+Expand and finance	التوسع والتمويل
+Supply and orders	التوريد والطلبات
+Customer growth	نمو العملاء
+Menu	القائمة
+Close menu	إغلاق القائمة
+View as	العرض كـ
+Undo	تراجع
+Item restored to cart.	تمت إعادة المنتج إلى السلة.
+per litre	للتر
+per kg	للكيلو
+Remove one pack	إنقاص عبوة
+Add one pack	زيادة عبوة
+Quick add goes to the ordering branch. Use the form for another branch or quantity.	الإضافة السريعة تذهب إلى فرع الطلب. استخدم النموذج لفرع آخر أو كمية مختلفة.
+Change	تغيير
+Financing request sent	تم إرسال طلب التمويل
+Order confirmed	تم تأكيد الطلب
+Request sent	أُرسل الطلب
+Almarai refers it to the partner	المراعي تحيله إلى الشريك
+Partner decides	الشريك يتخذ القرار
+These orders stay pending, and out of manufacturing demand, until the partner approves.	تبقى هذه الطلبات معلقة وخارج طلب التصنيع حتى يوافق الشريك.
+The order is now part of Almarai’s manufacturing demand. No real money was collected.	دخل الطلب ضمن طلب التصنيع لدى المراعي. لم يتم تحصيل أي مبلغ حقيقي.
+Continue as Almarai	المتابعة كالمراعي
+See order history	عرض سجل الطلبات
+Send financing request	إرسال طلب التمويل
+Add a product here, or start from the quantities suggested by your stock.	أضف منتجًا من هنا، أو ابدأ بالكميات المقترحة حسب مخزونك.
+See suggested orders	عرض الطلبات المقترحة
+Fill in this field.	املأ هذا الحقل.
+Enter a number.	أدخل رقمًا.
+Enter a whole number.	أدخل رقمًا صحيحًا.
+Choose a later date.	اختر تاريخًا لاحقًا.
+Check this value.	تحقق من هذه القيمة.`;
 const dict = Object.fromEntries(entries.split("\n").map(line=>line.split("\t")));
 const n="[\\d,.]+";
 function tr(value,lang){
@@ -804,6 +840,17 @@ function tr(value,lang){
   if(!text)return value;
   let result=dict[text];
   const rules=[
+    [/^Milk stock covers ([\d,.]+) days\. Order ([\d,.]+) L to cover the next 7 days\.$/, "مخزون الحليب يكفي $1 يوم. اطلب $2 لتر لتغطية الأيام السبعة القادمة."],
+    [/^Milk stock covers ([\d,.]+) days\. Nothing urgent to order\.$/, "مخزون الحليب يكفي $1 يوم. لا يوجد طلب عاجل."],
+    [/^(\d+) ideas ready to try\.$/, "$1 أفكار جاهزة للتجربة."],
+    [/^(\d+) waiting$/, "$1 بانتظارك"],
+    [/^Pack of ([\d,.]+ (?:L|kg))$/, (_,v)=>"عبوة "+tr(v,lang)],
+    [/^Add ([\d,.]+ (?:L|kg))$/, (_,v)=>"أضف "+tr(v,lang)],
+    [/^([\d,.]+) × pack of ([\d,.]+ (?:L|kg))$/, (_,c,v)=>c+" × عبوة "+tr(v,lang)],
+    [/^Rounded up to ([\d,.]+ (?:L|kg)), sold in full packs of ([\d,.]+ (?:L|kg))$/, (_,v,w)=>"تم التقريب إلى "+tr(v,lang)+"، لأن البيع بعبوات كاملة من "+tr(w,lang)],
+    [/^Enter ([\d,.]+) or more\.$/, "أدخل $1 أو أكثر."],
+    [/^Enter ([\d,.]+) or less\.$/, "أدخل $1 أو أقل."],
+    [/^Enter a multiple of ([\d,.]+)\.$/, "أدخل كمية من مضاعفات $1."],
     [/^(\d[\d,.]*) days of cover$/, "$1 يوم من تغطية المخزون"],
     [/^(\d[\d,.]*) days of stock cover · suggested (\d[\d,.]*) L order$/, "$1 يوم من تغطية المخزون · طلب مقترح $2 لتر"],
     [/^(\d[\d,.]*) days$/, "$1 يوم"],
