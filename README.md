@@ -24,6 +24,6 @@ Demo images and Almarai marks are used for the educational concept only. Almarai
 Community Cloud is linked to this repository's `main` branch.
 
 - **Deployment settings:** repository `ReemAlamoudi04/almarai-kitchen-mvp`, branch `main`, main file `streamlit_app.py`, Python 3.13. Changing the Python version later means deleting and redeploying the app.
-- **Update:** edit, run locally, then `git push origin main`. The app picks up the change automatically. If old content persists, choose **Reboot app** in the app's menu on share.streamlit.io (the page is cached in memory).
+- **Update:** edit, run locally, then `git push origin main`. The app picks up the change automatically. Refresh the page to see it. If something looks stuck, choose **Reboot app** in the app's menu on share.streamlit.io.
 - **Roll back:** `git revert <commit>` followed by `git push origin main`. This keeps history intact; do not force-push.
 - **Upgrade Streamlit:** the version is pinned in `requirements.txt` because `streamlit_app.py` styles Streamlit's own page elements. After raising it, check locally that the language switch and cart in the top bar are still clickable.

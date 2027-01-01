@@ -20,8 +20,13 @@ def embed_asset(relative_name: str) -> str:
     return f"data:{mime};base64,{base64.b64encode(path.read_bytes()).decode('ascii')}"
 
 
-@st.cache_data(show_spinner=False)
-def bundled_page() -> str:
+def bundle_version() -> tuple:
+    """Change whenever a file in dist/ changes, so pushed updates are not hidden by the cache."""
+    return tuple((str(p.relative_to(ROOT)), p.stat().st_mtime_ns, p.stat().st_size) for p in sorted(ROOT.rglob("*")) if p.is_file())
+
+
+@st.cache_data(show_spinner=False, max_entries=1)
+def bundled_page(version: tuple) -> str:
     """Inline the checked-in source and assets so the demo works without a second host."""
     page = (ROOT / "index.html").read_text(encoding="utf-8")
     for name in ("fonts.css", "style.css"):
@@ -40,4 +45,4 @@ st.set_page_config(page_title="Almarai Kitchen | Student concept demo", layout="
 st.markdown("<style>[data-testid='stMainBlockContainer']{padding:0!important;max-width:100%!important;} [data-testid='stHeader']{display:none!important;} [data-testid='stVerticalBlock']{gap:0!important;} [data-testid='stElementContainer']:has(iframe){height:100dvh!important;flex:0 0 100dvh!important;} [data-testid='stToolbar']{display:none!important;} iframe{border:0!important;width:100%!important;height:100dvh!important;display:block;} </style>", unsafe_allow_html=True)
 # The app remains a self-contained front end with per-browser demo state.
 # No recipes, payment information, or personal data are sent to a server.
-st.iframe(bundled_page(), height=1000)
+st.iframe(bundled_page(bundle_version()), height=1000)
