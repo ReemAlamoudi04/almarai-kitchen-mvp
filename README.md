@@ -4,9 +4,9 @@ Independent MBSC student concept — **not an official Almarai product**. This i
 
 ## Streamlit Community Cloud
 
-1. Push this demo source to a GitHub repository. Do not include research documents, credentials, personal data, or private hosting metadata.
+1. Push this demo source to a GitHub repository (this one is public). Do not include research documents, credentials, personal data, or private hosting metadata.
 2. At [share.streamlit.io](https://share.streamlit.io/), create an app from the repository's `main` branch, with `streamlit_app.py` as the entry point.
-3. In Sharing settings, select public if the app is not already public. The repository can stay private if permitted by Community Cloud; the public app itself must be deliberately enabled.
+3. In Sharing settings, select public if the app is not already public. Community Cloud allows only one app from a private repository at a time; a public repository avoids that limit.
 
 Run locally:
 

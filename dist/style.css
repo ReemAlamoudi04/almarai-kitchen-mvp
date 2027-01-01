@@ -48,3 +48,6 @@ table{width:100%;border-collapse:collapse;font-size:14px;text-align:left}th{font
 @media(max-width:1100px){.cart-grid{grid-template-columns:minmax(0,1fr)}.cart-checkout>.card{position:static}.crumb{font-size:12px}.destination-btn{width:155px}}@media(max-width:560px){.topbar .right{justify-content:center;gap:6px}.destination-btn{width:150px;padding:4px 7px}.dest-top small{font-size:10px}.dest-top b{font-size:11px}.cart-top{padding:6px 9px;min-height:42px}.cart-top svg{width:19px;height:19px}.cart-add-grid{grid-template-columns:1fr}.owner-strip{gap:12px}.owner-strip>div:first-child{flex-basis:100%}.cart-table{min-width:410px}.cart-source{padding-inline-start:0}}
 /* Keep the not-official disclaimer visible on small screens. */
 @media(max-width:900px){.sidebar-bottom{display:block;padding-top:6px;margin:0;border:0}.sidebar-bottom .tenant{display:none}.sidebar-bottom .legal{margin:0;padding:0;text-align:start}}
+/* Keep the disclaimer and footer clear of Streamlit's hosting badge (bottom right). */
+@media(min-width:901px){[dir="rtl"] .sidebar{padding-bottom:58px}}
+@media(max-width:900px){.footer{padding-bottom:58px}}
