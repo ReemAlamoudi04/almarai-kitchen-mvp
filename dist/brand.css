@@ -25,9 +25,9 @@
 .ic-recycle{--i:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%23000%27 stroke-width=%272.2%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27M4 12a8 8 0 1 1 2.5 5.8M4 19v-5h5%27/%3E%3C/svg%3E")}
 .ic-milk{--i:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%23000%27 stroke-width=%272.2%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27M9 3h6v4l2 3v11H7V10l2-3zM7 14h10%27/%3E%3C/svg%3E")}
 .p-milk{background-image:url(assets/brand/p-milk.webp)}
-.p-cream{background-image:url(assets/brand/p-cream.webp)}
-.p-cheese{background-image:url(assets/brand/p-cheese.webp)}
-.p-chicken{background-image:url(assets/brand/p-chicken.webp)}
+.p-cream{background-image:url(assets/brand/p-cream.svg)}
+.p-cheese{background-image:url(assets/brand/p-cheese.svg)}
+.p-chicken{background-image:url(assets/brand/p-chicken.svg)}
 .p-juice{background-image:url(assets/brand/p-juice.webp)}
 .logo{display:block;width:78px;height:50px;background:url(assets/brand/logo-white.webp) center/contain no-repeat}
 .prod-img{width:40px;height:40px;border-radius:9px;background-size:cover;background-position:center;flex:none}
@@ -98,7 +98,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:12px;margin-bottom:22px}
 .tile{border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;padding-bottom:12px}.tile>:not(.tile-img){margin-inline:12px}
 .tile-img{height:92px;background-size:auto 92px;background-position:center;background-repeat:no-repeat;margin-bottom:10px}
-.tile-img.p-milk{background-color:#264a9f}.tile-img.p-cream{background-color:#6bc960}.tile-img.p-cheese{background-color:#9adde4}.tile-img.p-chicken{background-color:#6bc960}.tile-img.p-juice{background-color:#46bb45}
+.tile-img.p-milk{background-color:#264a9f}.tile-img.p-cream{background-color:#4db8ee}.tile-img.p-cheese{background-color:#9adde4}.tile-img.p-chicken{background-color:#6bc960}.tile-img.p-juice{background-color:#46bb45}
 .tile h3{font-size:14px;min-height:2.7em}.tile-price{margin-top:4px;font-size:13px;color:var(--muted)}.tile-price b{color:var(--ink);font-size:15px}.tile-pack{font-size:12px;color:var(--muted);margin-bottom:10px}.tile .btn{margin-top:auto}
 .cart-lines form{border-top:1px solid var(--line);padding-top:18px}.hint-line{min-height:1.6em;margin-top:10px;font-size:14px;color:var(--muted)}.hint-line.rounded{color:#8a5200;font-weight:700}
 .stepper{display:inline-flex;align-items:center;border:1px solid #b9c9dd;border-radius:9px;background:#fff}.stepper button{width:38px;height:38px;border:0;background:none;color:var(--blue);display:grid;place-items:center;border-radius:8px;font-size:14px}.stepper button:hover:not(:disabled){background:#eef6fc}.stepper button:disabled{opacity:.35}
